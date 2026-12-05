@@ -78,25 +78,14 @@ mvn clean package
 
 5. Open http://localhost:8080/[context-path]
 
-## Screenshots
-
-| Home | Product list | Cart |
-| --- | --- | --- |
-| ![Home](docs/home.png) | ![Products](docs/products.png) | ![Cart](docs/cart.png) |
-
 ## Team
 
 | Member | Role |
 | --- | --- |
-| Ngo Tran Ngan Do | Team leader – [your tasks, e.g. architecture, cart, order flow] |
-| [Member 2] | [Task] |
-| [Member 3] | [Task] |
-| [Member 4] | [Task] |
-
-## Roadmap
-
-- [ ] [Online payment integration]
-- [ ] [Unit tests]
+| Ngo Tran Ngan Do | Team leader – User Interaction Management |
+| Cao Do Tri Dung |  Member - Login/Signup & Synchronize Management  |
+| Nguyen Cong Dai Loc | Member - Payment & Shipping Management |
+| Diep Chi Binh An - Member - Cart, Order, LineItem Management |
 
 ## Author
 
