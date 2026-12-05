@@ -90,8 +90,11 @@ mvn clean package
 ## Author
 
 **Ngo Tran Ngan Do** – [GitHub](https://github.com/LeoWestSide) 
-**Cao Do Tri Dung** – [GitHub](https://github.com/TriDung2802) 
-**Diep Chi Binh An** – [GitHub](https://github.com/) 
+
+**Cao Do Tri Dung** – [GitHub](https://github.com/TriDung2802)
+
+**Diep Chi Binh An** – [GitHub](https://github.com/)
+
 **Nguyen Cong Dai Loc** – [GitHub](https://github.com/LocSoDa1204) 
 
 
