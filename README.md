@@ -85,8 +85,13 @@ mvn clean package
 | Ngo Tran Ngan Do | Team leader – User Interaction Management |
 | Cao Do Tri Dung |  Member - Login/Signup & Synchronize Management  |
 | Nguyen Cong Dai Loc | Member - Payment & Shipping Management |
-| Diep Chi Binh An - Member - Cart, Order, LineItem Management |
+| Diep Chi Binh An | Member - Cart, Order, LineItem Management |
 
 ## Author
 
-**Ngo Tran Ngan Do** – [GitHub](https://github.com/LeoWestSide) · giordianongo2029@gmail.com
+**Ngo Tran Ngan Do** – [GitHub](https://github.com/LeoWestSide) 
+**Cao Do Tri Dung** – [GitHub](https://github.com/TriDung2802) 
+**Diep Chi Binh An** – [GitHub](https://github.com/) 
+**Nguyen Cong Dai Loc** – [GitHub](https://github.com/LocSoDa1204) 
+
+
